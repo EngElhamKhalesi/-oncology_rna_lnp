@@ -1,0 +1,5 @@
+target,type,sequence,length,gc_pct,tm_c,molecular_weight_g_mol,hairpin_risk_heuristic,max_self_complement_run,tlr7_8_ugugu_flag,reference_gc_pct,reference_tm_c,reference_mw_g_mol
+HER2,siRNA duplex (19 nt + dTdT),GCAGAAUGCCAGGUUCUGU,19,52.6,51.1,6077.8,low,0,False,52.8,65.6,12700
+BIRC5,siRNA duplex (19 nt + dTdT),GGACCACCGCAUCUCUACA,19,57.9,53.2,5979.8,low,0,False,57.9,69.7,13330
+KRAS G12D,ASO gapmer,UUUCACCACGUCAAC,15,46.7,,4472.0,low,0,False,46.7,,4472
+CTNNB1,Cas13d gRNA,GAAGUGAAUGCUGCUGCUGUGUGAAUU,27,44.4,,8691.4,low,0,True,41.4,,9304

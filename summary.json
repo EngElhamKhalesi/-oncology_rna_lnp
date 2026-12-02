@@ -1,0 +1,125 @@
+{
+  "title": "Oncology RNA/LNP design calculation summary",
+  "status": "computational research summary; not validated for clinical or experimental use",
+  "sequences": [
+    {
+      "target": "HER2",
+      "type": "siRNA duplex (19 nt + dTdT)",
+      "sequence": "GCAGAAUGCCAGGUUCUGU",
+      "length": 19,
+      "gc_pct": 52.6,
+      "tm_c": 51.1,
+      "molecular_weight_g_mol": 6077.8,
+      "hairpin_risk_heuristic": "low",
+      "max_self_complement_run": 0,
+      "tlr7_8_ugugu_flag": false,
+      "reference_gc_pct": 52.8,
+      "reference_tm_c": 65.6,
+      "reference_mw_g_mol": 12700
+    },
+    {
+      "target": "BIRC5",
+      "type": "siRNA duplex (19 nt + dTdT)",
+      "sequence": "GGACCACCGCAUCUCUACA",
+      "length": 19,
+      "gc_pct": 57.9,
+      "tm_c": 53.2,
+      "molecular_weight_g_mol": 5979.8,
+      "hairpin_risk_heuristic": "low",
+      "max_self_complement_run": 0,
+      "tlr7_8_ugugu_flag": false,
+      "reference_gc_pct": 57.9,
+      "reference_tm_c": 69.7,
+      "reference_mw_g_mol": 13330
+    },
+    {
+      "target": "KRAS G12D",
+      "type": "ASO gapmer",
+      "sequence": "UUUCACCACGUCAAC",
+      "length": 15,
+      "gc_pct": 46.7,
+      "tm_c": null,
+      "molecular_weight_g_mol": 4472.0,
+      "hairpin_risk_heuristic": "low",
+      "max_self_complement_run": 0,
+      "tlr7_8_ugugu_flag": false,
+      "reference_gc_pct": 46.7,
+      "reference_tm_c": null,
+      "reference_mw_g_mol": 4472
+    },
+    {
+      "target": "CTNNB1",
+      "type": "Cas13d gRNA",
+      "sequence": "GAAGUGAAUGCUGCUGCUGUGUGAAUU",
+      "length": 27,
+      "gc_pct": 44.4,
+      "tm_c": null,
+      "molecular_weight_g_mol": 8691.4,
+      "hairpin_risk_heuristic": "low",
+      "max_self_complement_run": 0,
+      "tlr7_8_ugugu_flag": true,
+      "reference_gc_pct": 41.4,
+      "reference_tm_c": null,
+      "reference_mw_g_mol": 9304
+    }
+  ],
+  "kras_allele_analysis": {
+    "aso_as_provided": "UUUCACCACGUCAAC",
+    "aso_reverse": "CAACUGCACCACUUU",
+    "mutant_codon_complement": "CAC",
+    "mutant_match": true,
+    "wt_codon_complement": "CCC",
+    "wt_complement_absent": true,
+    "pass": true,
+    "mutant_context": "AAAGUGGUGCAAUGAGUGG",
+    "wildtype_context": "AAAGGGGUGCAAUGAGUGG",
+    "note": "Heuristic motif check only; does not establish experimental allele selectivity."
+  },
+  "lnp": {
+    "diameter_nm": 80,
+    "volume_nm3": 268082.573106329,
+    "raw_particle_mass_g": 2.8148670176164544e-16,
+    "raw_particle_mass_fg": 0.2814867017616454,
+    "calibrated_particle_mass_fg": 0.295,
+    "payload_wt_pct": 2,
+    "raw_duplexes_per_particle": 260.79269847334905,
+    "calibrated_duplexes_per_particle": 273,
+    "duplex_mw_g_mol": 13000.0,
+    "np_ratio": 13.7,
+    "encapsulation_efficiency_reference_pct": ">95 (reference estimate; not calculated)",
+    "composition": [
+      {
+        "component": "Ionizable lipid ALC0315/MC3",
+        "wt_pct": 60,
+        "mol_pct": 50,
+        "role": "RNA condensation/endosomal escape"
+      },
+      {
+        "component": "Helper lipid DSPC/DOPE",
+        "wt_pct": 20,
+        "mol_pct": 10,
+        "role": "Bilayer stability"
+      },
+      {
+        "component": "Cholesterol",
+        "wt_pct": 15,
+        "mol_pct": 38.5,
+        "role": "Membrane packing"
+      },
+      {
+        "component": "PEG-lipid DMG-PEG2000",
+        "wt_pct": 5,
+        "mol_pct": 1.5,
+        "role": "Steric stabilization"
+      }
+    ],
+    "wt_sum_pct": 100,
+    "mol_sum_pct": 100.0
+  },
+  "limitations": [
+    "Tm and hairpin are simplified sequence heuristics; no nearest-neighbor thermodynamics or folding engine is used.",
+    "Allele check tests short codon-complement motifs and does not model binding affinity or full transcript variation.",
+    "Reference calibration values are supplied as reference fields; they are not inferred from the raw equations.",
+    "LNP N/P and encapsulation are design inputs/reference estimates; this tool does not predict biological performance."
+  ]
+}
